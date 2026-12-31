@@ -1,0 +1,29 @@
+{
+ "name": "Kibaro Alert",
+ "short_name": "Kibaro Alert",
+ "description": "Flood warning for the Kotu Stream: from the rain to the loudspeaker. The pilot is in preparation, there are no live warnings yet.",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#06233b",
+ "theme_color": "#06233b",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

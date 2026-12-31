@@ -1,0 +1,2 @@
+# git must not change a single byte: every file has a fingerprint in sw.js
+* -text
