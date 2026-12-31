@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cn8l1eK9zYMiVX3HFv2V0y7wViC6GXckz5ecWANTVKk=' 'sha256-6jlIV5585L2mhQ7Qxcmypr9JhimZ+39SJv1li2oWCHc=' 'sha256-dI2WTCJGRtAwKGIEQmP8Ee8mrBymYS5ZtCKvF1+mJ5k=' 'sha256-mdIRgE3/Bw7HP7BUbSlTzzgx2vf4oxXr/z21CAxTU80=' 'sha256-INw/WbAs67bN6BrD/VbHyoAhWWiiGSHysCJuOVSWTLw=' 'sha256-COfn0RWzGQhleDFMgijNwAdYUdsgdbuzgvRHvTD3p8I=' 'sha256-vX6vGJ06QeQ12oNwfn/gXUYe6fJs5ERnBPt9ubiJzr4=' 'sha256-q740apd2fHDfMF7VK2EeBL1RBrvsi4tag4dtP3vMwbk=' 'sha256-4VnMwO97mFIeDKy3uLCg+YOfJOvo7P4jPOyGjLkUW8Y='; style-src 'sha256-RCV2Wbq/KVfmyioH4BuQ9I1A0cZQG4qRBMJSwuaTw5I=' 'sha256-Pu775nWDfiYyj5NAx6bwU5NrXOe/52e63EgJjA7duMw='; img-src 'self' data:; font-src data:; media-src data:; connect-src 'none'; worker-src 'self'; child-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cn8l1eK9zYMiVX3HFv2V0y7wViC6GXckz5ecWANTVKk=' 'sha256-6jlIV5585L2mhQ7Qxcmypr9JhimZ+39SJv1li2oWCHc=' 'sha256-dI2WTCJGRtAwKGIEQmP8Ee8mrBymYS5ZtCKvF1+mJ5k=' 'sha256-mdIRgE3/Bw7HP7BUbSlTzzgx2vf4oxXr/z21CAxTU80=' 'sha256-INw/WbAs67bN6BrD/VbHyoAhWWiiGSHysCJuOVSWTLw=' 'sha256-COfn0RWzGQhleDFMgijNwAdYUdsgdbuzgvRHvTD3p8I=' 'sha256-0ErjddOJEcNxLf+HSQr6FZwBNF1FtFetl/kvnDuOqYU=' 'sha256-q740apd2fHDfMF7VK2EeBL1RBrvsi4tag4dtP3vMwbk=' 'sha256-4VnMwO97mFIeDKy3uLCg+YOfJOvo7P4jPOyGjLkUW8Y='; style-src 'sha256-z3ZensKHmhYx86R765Is08zGYw+V3nqwywHUHAwL3js=' 'sha256-Pu775nWDfiYyj5NAx6bwU5NrXOe/52e63EgJjA7duMw='; img-src 'self' data:; font-src data:; media-src data:; connect-src 'none'; worker-src 'self'; child-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script>
 /* The app needs the slash at the end of its address. This website answers with and without it, so the page adds it itself (once, never in a circle). */
@@ -152,7 +152,6 @@ legend { padding: 0; margin-bottom: 4px; font-size: 15px; }
 .haltbtn:disabled b { font-size: calc(var(--sign, 316px) * .19); }
 .halt .askpin { margin: 14px 0 0; text-align: left; }
 .halt .result { max-width: 100%; }
-.halt .tongues { margin: 18px 0 0; font-size: 20px; line-height: 1.32; color: #fff; text-shadow: 0 0 10px var(--bg), 0 0 3px var(--bg); }
 .tongues { margin: 0 0 12px; font: 600 16px/1.35 var(--display); color: var(--soft); text-wrap: balance; }
 .lost { background: var(--emergency); color: #160302; text-align: center; padding: 16px var(--gut); }
 .lost strong { display: block; font: 600 26px/1.2 var(--display); }
@@ -318,14 +317,12 @@ body.stale main { opacity: .42; filter: grayscale(1); }
 .al-two > div { min-width: 0; }
 .al-two .msg { font-size: clamp(20px, 2.1vw, 28px); padding: 18px 22px; }
 .al-boxes { display: flex; flex-wrap: wrap; gap: 9px; margin: 14px 0; }
-.sendrow { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-.clearbox { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 14px; display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; }
+.clearbox { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; }
 .clearbox label { margin-top: 0; }
 .clearbox label.check, .clearbox .result { flex: 1 1 100%; }
 .clearbox .field { flex: 1 1 180px; }
 .clearbox .oops { flex: 1 1 100%; }
 .oops .msg { margin: 10px 0 12px; font-size: 18px; }
-textarea.copyfall { min-height: 120px; margin-top: 10px; }
 
 /* boxes: a sign as well as a colour */
 .mark { flex: none; min-width: 48px; height: 34px; padding: 0 10px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; font: 600 14px/1 var(--display); border: 1.5px solid var(--bl, rgba(255, 255, 255, .7)); background: var(--bm, transparent); color: var(--bo, #fff); white-space: nowrap; }
@@ -488,6 +485,7 @@ footer { max-width: 1360px; margin: 0 auto; padding: 26px var(--gut) 40px; font-
 @media (max-width: 1100px) {
   .four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .boxes, .al-two, .rp { grid-template-columns: minmax(0, 1fr); }
+  .al-two .clearbox { border-top: 1px solid var(--line); padding-top: 14px; }
   .pair { gap: 34px 36px; }
 }
 @media (max-width: 760px) {
@@ -566,8 +564,8 @@ footer { max-width: 1360px; margin: 0 auto; padding: 26px var(--gut) 40px; font-
 /* an upright phone: the question stands under the picture, its buttons directly under the message */
 @media (max-width: 559px), (max-width: 760px) and (min-height: 620px) {
   .stage { grid-template-rows: auto; }
-  .halt { --sign: clamp(138px, min(47vw, 25vh), 210px); grid-template-columns: auto minmax(0, 1fr); gap: 0 16px; align-items: center; justify-items: start; text-align: left; margin: 14px 0 16px; }
-  .halt .tongues { margin: 0; font-size: 18px; text-wrap: wrap; }
+  .halt { --sign: clamp(138px, min(47vw, 25vh), 210px); margin: 14px 0 16px; }
+  .halt.pin { grid-template-columns: auto minmax(0, 1fr); gap: 0 16px; align-items: center; justify-items: start; text-align: left; }
   .halt .askpin { margin: 0 0 12px; }
   .halt .result { grid-column: 1 / -1; }
   .asking .levelcard { padding-top: min(40vw, 14vh); padding-bottom: 10px; }
@@ -607,6 +605,7 @@ footer { max-width: 1360px; margin: 0 auto; padding: 26px var(--gut) 40px; font-
   .question .mutebar { padding-block: 5px; } .question .mutebar button { min-height: 36px; padding: 5px 14px; }
   .told .levelcard { padding-top: 30vw; }
 }
+@media (max-height: 479px) and (max-width: 800px) { .asking .sky canvas, .halting .sky canvas { visibility: hidden; } }          /* a small phone on its side: no room for the map beside the words */
 /* a very low window: a phone on its side, or a page made much bigger. One thin line at the top, nothing at the bottom. */
 @media (max-height: 479px) {
   body { padding-bottom: 0; }
@@ -629,7 +628,6 @@ footer { max-width: 1360px; margin: 0 auto; padding: 26px var(--gut) 40px; font-
   .pick { padding: 9px 12px 10px; font-size: 14px; line-height: 1.3; }
   .pick b { font-size: 17px; }
   .haltbar:not(.over) { padding-block: 4px; } .haltbar button { min-height: 40px; padding: 4px 30px; font-size: 22px; }
-  .halt .tongues { margin-top: 9px; font-size: 15px; }
   .told .levelcard { padding-top: 10px; }
   .told .lv-badge b { font-size: 34px; }
   .told .lv-rain, .calling .lv-rain, .calling .scale { display: none; }
@@ -761,10 +759,7 @@ footer kibaro-sign { margin-top: 8px; }
     </section>
     <section id="halt" class="halt" aria-label="Stop the loudspeakers" hidden>
       <button type="button" id="haltBtn" class="haltbtn"><b>STOP</b><span>the loudspeakers</span></button>
-      <div>
-        <label id="haltPinBox" class="askpin" hidden>PIN<input id="haltPin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label>
-        <p id="haltTongues" class="tongues"></p>
-      </div>
+      <label id="haltPinBox" class="askpin" hidden>PIN<input id="haltPin" type="password" inputmode="numeric" maxlength="8" autocomplete="off"></label>
       <p id="haltOut" class="result" role="status"></p>
     </section>
     <section id="alarms" aria-label="Alarms"></section>
@@ -2080,8 +2075,7 @@ const Halt = {
     this.on = on; this.big = on && !asked && App.view === "now";
     if (changed("haltPlace", beside())) (beside() ? $("levelCard") : $("headline")).after($("halt"));          // on an upright phone directly under the headline
     show($("halt"), this.big); $("stage").classList.toggle("halting", this.big);
-    show($("haltPinBox"), !demo && far(d) && !App.pin);
-    setText($("haltTongues"), (demo ? "The real boxes say it in " : "The boxes say it in ") + inTongues(App.tongues) + "." + (demo && $("replaySound").checked ? " Here you hear a practice voice in English." : ""));
+    const pin = !demo && far(d) && !App.pin; show($("haltPinBox"), pin); $("halt").classList.toggle("pin", pin);
     this.place();
   },
   /* The bar lies over the page when the big button is only scrolled away: then nothing jumps. */
@@ -2462,18 +2456,6 @@ const phones = (d, list) => list.map((q) => { const b = (d.boxes || []).find((x)
 const tongues = () => h("p", { class: "tongues" }, "in " + inTongues(App.tongues));
 const badge = (st, id) => h("span", { class: "mark st-" + st, title: BOXSTATE[st].word }, id + (BOXSTATE[st].mark ? " " + BOXSTATE[st].mark : ""));
 
-async function copyText(text, out, area) {
-  try {
-    await navigator.clipboard.writeText(text);
-    result(out, { ok: true, text: "Copied. Paste it into WhatsApp." });
-  } catch (e) {
-    area.value = text; show(area, true); area.focus(); area.select();
-    let ok = false;
-    try { ok = document.execCommand("copy"); } catch (e2) { ok = false; }
-    result(out, ok ? { ok: true, text: "Copied. Paste it into WhatsApp." } : { ok: false, text: "Could not copy by itself. Select the text below and copy it." });
-  }
-}
-
 function sentCard(first) {
   const hd = alarmHead(first);
   const note = h("p", { class: "result", role: "status" });
@@ -2481,9 +2463,6 @@ function sentCard(first) {
   const why = h("p", {});
   const msg = h("span");
   const list = h("p", { class: "al-boxes" });
-  const copyOut = h("span", { class: "result", role: "status" });
-  const area = h("textarea", { class: "copyfall", hidden: true, readonly: true });
-  const copy = h("button", { type: "button", class: "primary" }, "Copy the message for WhatsApp");
   const tick = h("input", { type: "checkbox" });
   const np = nameAndPin();
   const clear = h("button", { type: "button", disabled: true }, "Send the all-clear");
@@ -2497,9 +2476,8 @@ function sentCard(first) {
   const said = h("blockquote", { class: "msg" }, msg), spoken = tongues();
   const el = h("article", {}, hd.head, h("div", { class: "al-flat" }, note, trouble, h("div", { class: "al-two" },
     h("div", {}, said, spoken, list, why),
-    h("div", {}, h("div", { class: "sendrow" }, copy, copyOut), area, clearBox))));
+    h("div", {}, clearBox))));
   let current = first, listSig = "", inForce = [];
-  copy.addEventListener("click", () => copyText(current.share_text || (current.message && current.message.text) || "", copyOut, area));
   tick.addEventListener("change", () => { clear.disabled = !tick.checked; });
   clear.addEventListener("click", async () => {
     if (!tick.checked) return;
@@ -2537,14 +2515,14 @@ function sentCard(first) {
       setText(hd.time, "At " + hhmm(a.decided) + (a.decided_by ? " by " + a.decided_by : "") + late + (a.expires && !stop ? ". Valid until " + hhmm(a.expires) : ""));
       show(note, !!note.textContent && (unsent || !note.classList.contains("bad")));
       show(trouble, badOnes.length > 0 || !!problem);
-      show(copy, a.level !== "TEST" && !stop); show(said, !stop); show(spoken, !stop);
+      show(said, !stop); show(spoken, !stop);
       if (stop) setText(trouble, (problem ? "NOT STOPPED. The radio of the base station reports: " + problem + " " : unsent ? "NOT STOPPED. " + (plugged ? "" : "No base station is connected. ") : "Not every box has said that it is silent. ") + "Phone these mosques, somebody there can switch off the amplifier: " + phones(d, problem ? boxes : badOnes) + ".");
-      else if (problem) setText(trouble, "The radio of the base station has NOT SENT it. It reports: " + problem + (a.level === "TEST" ? " This is only a test, there is no flood alarm." : " Phone the mosques now and send the WhatsApp message: " + phones(d, boxes) + "."));
+      else if (problem) setText(trouble, "The radio of the base station has NOT SENT it. It reports: " + problem + (a.level === "TEST" ? " This is only a test, there is no flood alarm." : " Phone the mosques now: " + phones(d, boxes) + "."));
       else if (badOnes.length) setText(trouble,
         a.level === "TEST" ? (unsent ? "The test did not reach any box: no base station is connected." : "The test was not confirmed by: " + badOnes.map((b) => b.id).join(", ") + ".") + " This is only a test, there is no flood alarm. Check the radio and the boxes."
           : unsent ? (a.held && plugged ? "NOT SENT to the boxes. The base station is back, but nobody knows whether it still rains. The message goes out as soon as the gauge, or a reading typed in by hand, shows that rain has fallen in the last hour."
-            : plugged ? "NOT SENT to the boxes so far. The model tries again in a moment." : "NOT SENT to the boxes: no base station is connected.") + " Phone the mosques now and send the WhatsApp message: " + phones(d, badOnes) + "."
-          : (plugged ? "" : "No base station is connected now. ") + (badOnes.length === boxes.length ? "No box has confirmed the order. Phone the mosques now and send the WhatsApp message: " + phones(d, badOnes) + "."
+            : plugged ? "NOT SENT to the boxes so far. The model tries again in a moment." : "NOT SENT to the boxes: no base station is connected.") + " Phone the mosques now: " + phones(d, badOnes) + "."
+          : (plugged ? "" : "No base station is connected now. ") + (badOnes.length === boxes.length ? "No box has confirmed the order. Phone the mosques now: " + phones(d, badOnes) + "."
             : badOnes.length + " of " + boxes.length + " boxes did not confirm: " + phones(d, badOnes) + ". Phone those places.") + (a.held ? " For an hour the gauge has shown no rain, or it is silent, so the order is not repeated now." : ""));
       setText(why, a.why || "");
       setText(msg, a.message ? a.message.text : "");
