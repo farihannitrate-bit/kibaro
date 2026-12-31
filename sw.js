@@ -2,8 +2,8 @@
 /* Keeps the app on the device, so that it opens without internet. It only touches its own folder and its own store ("kibaro-...").
    Every file has a fingerprint. All files are fetched and checked first; only then is anything written, and nothing is ever deleted here.
    So a failed or changed file can never take away the good copy that is already on the device. */
-const VERSION = "kibaro-460717b15846", FILES = {
- "index.html": "d1cc4cad4b2bf28b4636377877948ead9de10df1117f058b68e01008c7109c3d",
+const VERSION = "kibaro-85cd8f033d5f", FILES = {
+ "index.html": "8981dec47fc3c1959affc5e8833f22bf9a156dfb5c49d2bc85330500fc6dd4be",
  "manifest.webmanifest": "ea94aab1300f8935e98780728c892a90e330db8060951a1de54154cb9f2ceb5a",
  "icon-192.png": "af5adf38410ab9014f815a926fa788450e25b35a76dae802e393026ae0c94111",
  "icon-512.png": "3fd68181149af1f6ec2402504896d6babb1a8ca225093e8f61835dbc5eeb3ebd",
